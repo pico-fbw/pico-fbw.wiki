@@ -34,9 +34,11 @@ Be aware this error will only activate if normal mode is currently selected. Eve
 
 - Causes
   - This issue is usually caused by a timeout with the IMU after it has been successfully initialized and was confirmed working after bootup.
+  - It can also be caused if the system enters an unsafe state while in normal mode which exceeds the allowed flight envelope, such as an extremely high pitch or bank value.
 - Fixes
   - This usually occurs when some wires have gotten disconnected, so please check all the connections with the IMU and restart the system.
   - If the problem persists, ensure your wiring is secure and cannot loosen in flight.
+  - The system *should* protect from crazy high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring). 
 
 ### FBW-500
 
