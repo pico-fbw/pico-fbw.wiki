@@ -7,3 +7,4 @@
   - [Building and Configuring](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring)
     - [Building](https://github.com/MylesAndMore/pico-fbw/wiki/Building)
     - [Configuring](https://github.com/MylesAndMore/pico-fbw/wiki/Configuring)
+  - [Error Codes](https://github.com/MylesAndMore/pico-fbw/wiki/Error-Codes)
