@@ -65,3 +65,16 @@ This code also indicates an error pertaining to the IMU, but of a slightly diffe
   - Ensure that the IMU is of the right type (default is BNO055) and good quality. The system validates the identity of the IMU so if it receives an unexpected or invalid response, this error will trigger. You can take a look at [my recommended units](https://github.com/MylesAndMore/pico-fbw/wiki/Materials) to purchase here that have been confirmed to work with the system.
   - If you are using a different IMU type than the default, you will have to re-configure the project for that type to clear this error.
   - Make sure that the IMU is fully calibrated as per the [calibration guide](https://github.com/MylesAndMore/pico-fbw/wiki/First-Boot-&-Calibration).
+
+### FBW-2000
+
+This code indicates an error with the PID tuning process.
+
+- Causes
+  - Tuning of PID constants has failed.
+  - Tuning of PID constants has not yet been completed.
+- Fixes
+  - If tuning has failed, unfortunately not much can be done without modifications to the configuration file and possibly tuning the PID manually.
+    - PID autotuning is quite complicated and may not work well with every system, so if it has failed in your case it is probably for good reason. You can try to remedy this issue by changing parameters as you see fit in the autotuning section of the config file, or
+    - (recommended option) Tune the PID manually. Guides on how to tune PID can be found online.
+  - If you were not within the tuning mode when this error occurred, this means no tuning has currently been completed. Either complete tuning before attempting to engage any assisting modes, or specify manual tuning values in the configuration to clear this error.
