@@ -1,4 +1,6 @@
-So, you want to get started implementing the project. That's great! Here is a quick guide on how to wire up everything correctly. It can get a bit complicated, so take your time and double-check your work. Do note that this wiring only applies to the pre-compiled binaries; if you chose to build the project yourself and modify any pin values, use those instead.
+So, you want to get started implementing the project. That's great! Here is a quick guide on how to wire up everything correctly. It can get a bit complicated, so take your time and double-check your work.
+
+Do note that this wiring only applies to the pre-compiled binaries; if you chose to build the project yourself and modify any pin locations, use those instead.
 
 This [interactive pinout](https://pico.pinout.xyz/) of the Pico may be useful in locating the correct pins.
 
@@ -23,16 +25,12 @@ A given list item is formatted as:
   - **GND** _m2f_ (servos) [3] : _N/A_
     - Similarly to above, connect each of the servos' **GND** connections to the available ones on your receiver. This is usually an outer brown/black wire on servos.
 - ### Input
-  - **SDA** _f2f_ (IMU) : **I2C0_SDA**
-    - Connect the **SDA** pin of your IMU to any of the **I2C0_SDA** pins on the Pico.
-    - I used **GP8**, but there are many different options, use the link I provided above to look them up if you wish.
-  - **SCL** _f2f_ (IMU) : **I2C0_SCL**
-    - Connect the **SCL** pin of your IMU to any of the **I2C0_SCL** pins on the Pico.
-    - I used **GP9**.
+  - **SDA** _f2f_ (IMU) : **GP8**
+  - **SCL** _f2f_ (IMU) : **GP9**
   - **INPUT_AIL_PIN** _f2f_ : **GP1**
     - These input pins are going from the signal pin for the respective channel (in this case aileron) to the respective GPIO pin on the Pico.
     - If you don't know which channels correspond to which control surfaces, you can simply go through and unplug different inputs while testing them to eliminate options.
-    - If you don't know which pin is the signal pin, connect your servo as you normally would to the row of pins. Whichever pin on the reciever is contacting the signal wire (usually orange, yellow, beige, or blue) is your signal pin.
+    - If you don't know which pin is the signal pin, connect your servo as you normally would to the row of pins. Whichever pin on the receiver is contacting the signal wire (usually orange, yellow, beige, or blue) is your signal pin.
   - **INPUT_ELEV_PIN** _f2f_ : **GP3**
   - **INPUT_RUD_PIN** _f2f_ : **GP5**
   - **MODE_SWITCH_PIN** _f2f_ : **GP7**
