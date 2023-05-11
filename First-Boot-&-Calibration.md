@@ -17,4 +17,4 @@ Wait! I know that you've wired everything up (great job by the way), but don't p
 
 ## PID Calibration
 
-- The system uses a PID system to operate the flight controls in all modes except direct, so a properly tuned system is required for good function. Each aircraft behaves differently so you will have to complete this tuning for your case. This is covered in the [next page](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Calibration).
+- The system uses a PID system to operate the flight controls in all modes except direct, so a properly tuned system is required for good function. Each aircraft behaves differently so you will have to complete this tuning for your case. This is covered in [another page](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Calibration), but I recommend reading up on [how to operate the system](https://github.com/MylesAndMore/pico-fbw/wiki/How-To-Use-the-System) before attempting that..
