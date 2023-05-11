@@ -7,4 +7,4 @@ I would recommend you take a look at the [configuration file](https://github.com
 - [Wiring](https://github.com/MylesAndMore/pico-fbw/wiki/Wiring)
 - [First Boot & Calibration](https://github.com/MylesAndMore/pico-fbw/wiki/First-Boot-&-Calibration)
 - [How To Use the System](https://github.com/MylesAndMore/pico-fbw/wiki/How-To-Use-the-System)
-- [PID Calibration](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Calibration
+- [PID Calibration](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Calibration)
