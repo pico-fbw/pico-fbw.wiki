@@ -7,6 +7,6 @@
     - [How To Use the System](https://github.com/MylesAndMore/pico-fbw/wiki/How-To-Use-the-System)
     - [PID Tuning](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Tuning)
   - [Building and Configuring](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring)
-    - [Building](https://github.com/MylesAndMore/pico-fbw/wiki/Building)
     - [Configuring](https://github.com/MylesAndMore/pico-fbw/wiki/Configuring)
+    - [Building](https://github.com/MylesAndMore/pico-fbw/wiki/Building)
   - [Error Codes](https://github.com/MylesAndMore/pico-fbw/wiki/Error-Codes)
