@@ -1,1 +1,20 @@
-tbd
+Here is some quick information on how to use the system before you take your first flight.
+
+### Mode switch
+- This is the heart of the system! It controls the current mode of the system.
+- The system will attempt to enter whichever mode is currently selected, and if this is not possible, it will degrade to a lower mode until it is satisfied.
+- The lowest position always corresponds to direct mode.
+- If you are using a two-position switch:
+  - The highest position corresponds to normal mode.
+- If you are using a three-position switch:
+  - The middle position corresponds to normal mode.
+  - The highest position is not yet implemented.
+
+### Direct mode
+- The system will enter this mode automatically if it feels something is crucially wrong, or if the user selects it.
+- User inputs are transmitted directly to the flight controls.
+
+### Normal mode
+- The system will attempt to hold the user's inputs.
+- Must be entered through the mode switch.
+- Similar to an Airbus fly-by-wire system, to provide an analogy.
