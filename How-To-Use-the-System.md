@@ -4,9 +4,9 @@ Here is some quick information on how to use the system before you take your fir
 - This is the heart of the system! It controls the current mode of the system.
 - The system will attempt to enter whichever mode is currently selected, and if this is not possible, it will degrade to a lower mode until it is satisfied.
 - The lowest position always corresponds to direct mode.
-- If you are using a two-position switch:
+- _If you are using a two-position switch:_
   - The highest position corresponds to normal mode.
-- If you are using a three-position switch:
+- _If you are using a three-position switch:_
   - The middle position corresponds to normal mode.
   - The highest position is not yet implemented.
 
