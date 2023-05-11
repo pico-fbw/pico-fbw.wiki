@@ -14,7 +14,7 @@ You have two options, automatic and manual tuning.
 
 ## Manual
 - **Disclaimer!** This mode is only intended for advanced users who already know how a PID control loop works.
-- The system's PID constants can be defined manually in the configuration. If this is done, the system will skip automatic tuning and use those constants directly.
+- The system's PID constants can be defined manually in the [configuration](https://github.com/MylesAndMore/pico-fbw/wiki/Configuring). If this is done, the system will skip automatic tuning and use those constants directly.
 - Tune using trial-and-error. Set some constants, enter normal mode, test how they work, and adjust as needed. I have provided some starting values in the configuration values.
 - Good luck!
 
