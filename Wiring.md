@@ -12,10 +12,11 @@ A given list item is formatted as:
 
 - ### Power
   - **VIN** _f2f_ (Pico) : **VSYS**
-    - Connect a source of power to **VSYS** on the Pico. The easiest source will likely be a spare 5V pin on your receiver that would normally be used to power a servo.
-    - Note that if you are using this approach of powering the Pico from a spare channel on your receiver--if that channel can be mapped to a switch--consider using that as the system's mode switch (pin info below).
+    - Connect a source of power (1.8-5.5V) to **VSYS** on the Pico.
+    - The easiest option would be to use the 5V pin from your mode switch channel.
   - **GND** _f2f_ (Pico) : **GND**
     - Similarly to **VIN**, connect a ground source to any of the Pico's **GND** pins.
+    - Again, the easiest option would be to use the ground pin from your mode switch channel.
   - **VIN** _f2f_ (IMU) : **3V3**
     - Connect the **VIN** (it might also be called VCC, etc.) of your IMU to the correct power supply on the Pico, likely 3.3V on the **3V3** pin.
   - **GND** _f2f_ (IMU) : **GND**
@@ -33,7 +34,6 @@ A given list item is formatted as:
   - **INPUT_ELEV_PIN** _f2f_ : **GP3**
   - **INPUT_RUD_PIN** _f2f_ : **GP5**
   - **MODE_SWITCH_PIN** _f2f_ : **GP7**
-    - If you are not using a mode switch, make sure you update your [configuration](https://github.com/MylesAndMore/pico-fbw/wiki/Configuring) to avoid any errors! The mode switch is enabled by default in the system so bad things will happen if there is an absence of one. 
 - ### Output
   - **SERVO_AIL_PIN** _m2f_ : **GP2**
     - These output pins are going from the GPIO pin for the respective channel to its respective servo signal pin (usually orange, yellow, beige, or blue).
