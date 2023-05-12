@@ -2,7 +2,7 @@ Here is some quick information on how to use the system before you take your fir
 
 ### Mode switch
 - This is the heart of the system! It controls the current mode of the system.
-- The system will attempt to enter whichever mode is currently selected, and if this is not possible, it will degrade to a lower mode until it is satisfied.
+- The system will attempt to enter whichever mode is currently selected, and if this mode is not safely achievable, the system will automatically degrade itself into lower and lower modes.
 - The lowest position always corresponds to direct mode.
 - _If you are using a two-position switch:_
   - The highest position corresponds to normal mode.
