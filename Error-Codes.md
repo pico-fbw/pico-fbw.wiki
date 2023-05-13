@@ -19,6 +19,8 @@ This error code can signify either a solid LED or extinguished LED.
 
 ### FBW-100
 
+![fbw100](https://github.com/MylesAndMore/pico-fbw/assets/43725835/f3fe2435-6c26-4703-841d-4ce23de46ab1)
+
 This is less of an error and more of a status. It will occur while the system is calibrating, either during the first boot or after a full system reset.
 The LED will only flash at this fast rate during calibration, it should eventually stop and hopefully become steady. The time spent calibrating depends on your configuration, but the default should take about 3-4 minutes.
 
@@ -27,6 +29,8 @@ The LED will only flash at this fast rate during calibration, it should eventual
   - If the LED continues blinking at a fast rate for an abnormally long time (5 or more minutes), you likely have something wrong with your program, such as a corrupted build. Try calibrating again, re-building/re-flashing the board, or [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new).
 
 ### FBW-250
+
+![fbw250](https://github.com/MylesAndMore/pico-fbw/assets/43725835/9b95ecfb-0d47-4be4-9272-e2826023856f)
 
 This indicates that there has been an error and the system has forcibly exited normal mode.
 
@@ -42,6 +46,8 @@ Be aware this error will only activate if normal mode is currently selected. Eve
 
 ### FBW-500
 
+![fbw500](https://github.com/MylesAndMore/pico-fbw/assets/43725835/7c3a8791-baa3-41cc-99e4-6062514d0500)
+
 This code indicates an error has occurred with the calibration process.
 
 - Causes
@@ -55,6 +61,8 @@ This code indicates an error has occurred with the calibration process.
 
 ### FBW-1000
 
+![fbw1000](https://github.com/MylesAndMore/pico-fbw/assets/43725835/62077575-46ec-4c70-b4fd-d985877484d0)
+
 This code also indicates an error pertaining to the IMU, but of a slightly different nature than FBW-250.
 
 - Causes
@@ -67,6 +75,8 @@ This code also indicates an error pertaining to the IMU, but of a slightly diffe
   - Make sure that the IMU is fully calibrated as per the [calibration guide](https://github.com/MylesAndMore/pico-fbw/wiki/First-Boot-&-Calibration).
 
 ### FBW-2000
+
+![fbw2000](https://github.com/MylesAndMore/pico-fbw/assets/43725835/225038a4-36cb-471d-82d6-2aa6359a734d)
 
 This code indicates an error with the PID tuning process.
 
