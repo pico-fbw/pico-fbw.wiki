@@ -5,7 +5,7 @@ I have also included recommendations about specific products that have been conf
 - ### Raspberry Pi Pico
   - You can't really go wrong here. Pretty much any version from any site (Amazon, AliExpress, etc.), official or not, should theoretically work, just choose whatever is the cheapest option.
   - One thing to note is that not all options, especially the cheaper ones, include pre-soldered pins. You will need these pins to connect wires to, so ensure your option either comes with them pre-soldered, or you are comfortable soldering the pins yourself.
-  - The system has not yet been tested with the Pico W, but it probably will work just as well. You can try using one (let me know how it goes) if you have one lying around, but the extra functionality is not needed by this project.
+  - The system fully supports the Pico W as well. You are welcome to use one if you have one lying around, but the extra functionality is not required by this project.
 - ### Micro-USB cable **with data transfer!!**
   - *Very important!* Make sure your cable has data transfer functionality, otherwise, you will be unable to flash the program!
   - Some sellers will bundle in one of these cables with a purchase of a Pico, these will always have data functionality so if you don't have one, this might be the way to go.
