@@ -9,7 +9,7 @@ For convenience, I have also included a GIF of what each error looks like, so yo
 
 ### FBW-0
 
-This error code can signify either a solid LED or extinguished LED.
+This error code can signify either a solid LED or an extinguished LED.
 
 - Causes
   - A solid LED means the system is powered on, has no current operational errors, and all systems are operating normally.
@@ -42,7 +42,7 @@ Be aware this error will only activate if normal mode is currently selected. Eve
 - Fixes
   - This usually occurs when some wires have gotten disconnected, so please check all the connections with the IMU and restart the system.
   - If the problem persists, ensure your wiring is secure and cannot loosen in flight.
-  - The system *should* protect from crazy high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring). 
+  - The system *should* protect from any crazy high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring). 
 
 ### FBW-500
 
@@ -52,11 +52,11 @@ This code indicates an error has occurred with the calibration process.
 
 - Causes
   - The system detects an extremely high offset (calibration) value (20 or larger by default).
-  - It is highly unlikely, but this can also indicate there was an error writing the values to the flash memory.
+  - It is highly unlikely, but this can also indicate there was an error in writing the values to the flash memory.
 - Fixes
-  - First, completely reset the board by flashing and running the *pico-fbw-reset* binary file, which you can find on the [releases page](https://github.com/MylesAndMore/pico-fbw/releases/latest).
-  - **Before** reflashing the system, double check all of your wiring and connections! This error is most often caused by a disconnected or loose input wire that is causing erroneous input values to the calibrator.
-  - If you are still experiencing the error, you may have to [re-configure the system](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring) to ignore high calibration offsets, for example if you have a large trim setting on your radio.
+  - First, completely reset the board by running the *pico-fbw-reset.uf2* binary file, which you can find on the [release page](https://github.com/MylesAndMore/pico-fbw/releases/latest). This will clear any garbage calibration data that may have been written.
+  - **Before** reflashing the system, double-check all of your wiring and connections! This error is most often caused by a disconnected or loose input wire that is causing erroneous input values to be sent to the calibrator.
+  - If you are still experiencing the error, you may have to [re-configure the system](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring) to ignore high calibration offsets, for example, if you have an abnormally large trim setting on your radio.
   - If that still does not work, there may be an issue with your board's flash. If you somehow managed to get this far, you should probably [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) for us to take a look at.
 
 ### FBW-1000
@@ -70,7 +70,7 @@ This code also indicates an error pertaining to the IMU, but of a slightly diffe
 - Fixes
   - The system runs many checks to confirm the identity and working status of the IMU, as does the IMU itself. Any of these checks failing can cause this error. As such, there are many different possible failure points, so I will cover the most common ones here. As always, if this doesn't work for you, feel free to [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) and get some help.
   - Check that the IMU's wiring is securely connected--this error is often caused by wires that may have loosened in flight.
-  - Ensure that the IMU is of the right type (default is BNO055) and good quality. The system validates the identity of the IMU so if it receives an unexpected or invalid response, this error will trigger. You can take a look at [my recommended units](https://github.com/MylesAndMore/pico-fbw/wiki/Materials) to purchase here that have been confirmed to work with the system.
+  - Ensure that the IMU is of the right type (default is BNO055) and has good quality. The system validates the identity of the IMU so if it receives an unexpected or invalid response, this error will trigger. You can take a look at [my recommended units](https://github.com/MylesAndMore/pico-fbw/wiki/Materials) to purchase here that have been confirmed to work with the system.
   - If you are using a different IMU type than the default, you will have to re-configure the project for that type to clear this error.
   - Make sure that the IMU is fully calibrated as per the [calibration guide](https://github.com/MylesAndMore/pico-fbw/wiki/First-Boot-&-Calibration).
 
