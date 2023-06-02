@@ -22,4 +22,4 @@ You have two options, automatic and manual tuning.
 - This only applies to automatic tunings!
 - If you want to reset your tunings, for example, if you are using a different aircraft, you can simply drop the reset program onto your Pico. It is available on [our releases page](https://github.com/MylesAndMore/pico-fbw/releases) (_pico-fbw-reset.uf2_). This program deletes all data written to the flash by the system, which includes PID tunings _as well as_ controls calibration data from earlier.
 - This means that you must calibrate the controls again, as you did in your [first boot](https://github.com/MylesAndMore/pico-fbw/wiki/First-Boot-&-Calibration).
-- Note that you may also want to run this reset program if you plan on using your Pico for another program if the other program stores data in the flash memory, as the programs may conflict otherwise.
+- Note that you may also want to run this reset program if you plan on using your Pico for another program. It is unlikely, but another program could possibly interpret pico-fbw's data as its own which could cause issues.
