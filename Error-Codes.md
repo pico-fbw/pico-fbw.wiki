@@ -59,6 +59,17 @@ This code indicates an error has occurred with the calibration process.
   - If you are still experiencing the error, you may have to [re-configure the system](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring) to ignore high calibration offsets, for example, if you have an abnormally large trim setting on your radio.
   - If that still does not work, there may be an issue with your board's flash. If you somehow managed to get this far, you should probably [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) for us to take a look at.
 
+### FBW-800
+
+_GIF TBD_
+
+This code indicates an error has occurred while setting up the servos.
+
+- Causes
+  - The system could not properly configure the servos connected to it.
+- Fixes
+  - Try different servos if possible. If not, [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) so we can further look into details.
+
 ### FBW-1000
 
 ![fbw1000](https://github.com/MylesAndMore/pico-fbw/assets/43725835/62077575-46ec-4c70-b4fd-d985877484d0)
