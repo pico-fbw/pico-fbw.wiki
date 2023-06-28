@@ -10,7 +10,9 @@ You have two options, automatic and manual tuning.
   - Flip your mode switch to the uppermost position. If automatic tuning has not been completed yet, the system will automatically begin tuning. Make sure to keep watchful eyes on your aircraft **at all times** and be ready to take control if needed.
   - The system will abandon automatic tuning if it senses manual inputs on the controls or if the mode switch is returned to direct.
   - You'll know tuning is complete when the system ceases making inputs on the controls.
-  - At this point, I would recommend bringing the aircraft down to ensure there are no error codes (the LED should be steady). If this is the case, tuning is complete and these values have been saved to your device, so you shouldn't have to tune again unless you change your aircraft!
+  - At this point, I would recommend bringing the aircraft down to ensure there are no error codes (the LED should be steady). If this is the case, tuning is complete and these values have been saved to your device, so you shouldn't have to tune again unless...
+  - ...you make any changes to your aircraft. If you, for example, change the weight and balance of your aircraft or move the Pico to another aircraft, you will have to complete all calibration once again.
+    - The steps of how to accomplish this can be found [below](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Tuning#resetting).
 
 ## Manual
 - **Disclaimer!** This mode is only intended for advanced users who already know how a PID control loop works.
