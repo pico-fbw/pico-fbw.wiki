@@ -1,12 +1,14 @@
-So, you want to get started implementing the project. That's great! Here is a quick guide on how to wire up everything correctly. It can get a bit complicated, so take your time and double-check your work.
+So, you want to get started implementing the project. That's great! This step gets a bit complicated but it's also one of the most important, so take your time and double-check your work.
 
-Do note that this wiring only applies to the pin locations of the pre-built program; if you chose to build the project yourself and modify any pin locations, use those instead.
+Do note that this wiring only applies to the pin locations of the pre-built program; if you chose to build the project yourself and modify any pin locations, take note of those and use them instead.
 
 This [interactive pinout](https://pico.pinout.xyz/) of the Pico may be useful in locating the correct pins.
 
 A given list item is formatted as:
 - **PIN** _wire type_ (device, if applicable) [number of connections, if applicable] : **\<pin on Pico\>**
   - _f2f_ signifies a female-to-female jumper wire and _m2f_ signifies a male-to-female jumper wire.
+
+Happy wiring!
 
 ***
 
