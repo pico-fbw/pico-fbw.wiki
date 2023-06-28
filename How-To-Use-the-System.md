@@ -19,3 +19,5 @@ Here is some quick information on how to use the system before you take your fir
 - The system will attempt to hold the user's inputs.
 - This mode must be entered through the mode switch.
 - Operates similarly to an Airbus fly-by-wire system.
+
+Great! Now that you understand how the system works, it's time to move on to [some more tuning](https://github.com/MylesAndMore/pico-fbw/wiki/PID-Tuning).
