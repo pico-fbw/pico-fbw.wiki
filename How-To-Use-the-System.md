@@ -1,9 +1,11 @@
 Here is some quick information on how to use the system before you take your first flight.
 
 ### Mode switch
-- This is the heart of the system! It controls the current mode of the system.
-- The system will attempt to enter whichever mode is currently selected, and if this mode is not safely achievable, the system will automatically degrade itself into lower and lower modes.
-- The lowest position always corresponds to direct mode.
+- On startup, the system will enter whichever mode is currently selected. If the user moves the switch to a different position, the system will then attempt to engage that mode.
+- The system itself is also able to automatically change modes. For example, it can enter holding mode after auto mode is complete, or enter direct mode if there is a problem with a sensor.
+  - Moving the mode switch to a new position will always enter that mode no matter what the system has commanded. The user always has the last word!
+  - The only exception is if there is a failure, and there the system will prevent entering all modes other than direct, but this is unlikely.
+- **Positions:** The lowest position always corresponds to direct mode.
 - _If you are using a two-position switch:_
   - The highest position corresponds to normal mode.
 - _If you are using a three-position switch:_
