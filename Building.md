@@ -11,4 +11,4 @@ Now that you have configured the project to your liking, it's time to build it s
     - If you want Wi-Fly: `cmake -B build -DPICO_SDK_FETCH_FROM_GIT=ON -DPICO_BOARD=pico_w -DWIFLY_ENABLED=ON && cmake --build build`
     - If you don't want Wi-Fly: `cmake -B build -DPICO_SDK_FETCH_FROM_GIT=ON -DPICO_BOARD=pico_w -DWIFLY_ENABLED=OFF && cmake --build build`
 - This will automatically download the Pico SDK if you haven't already, set everything up for your specific board, and then build the project.
-  - If you have followed all prior steps correctly, the build will succeed, and you can access your built program in `pico-fbw/build/src/`. You can now take the `pico-fbw.uf2` file and transfer it to your Pico to start running your newly reconfigured program!
+  - If you have followed all prior steps correctly, the build will succeed, and you can access your built program in the `build` folder. You can now take the `pico-fbw.uf2` file and transfer it to your Pico to start running your newly reconfigured program!
