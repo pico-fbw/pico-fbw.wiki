@@ -28,8 +28,8 @@ Happy wiring!
   - **GND** _m2f_ (servos) [3] : _N/A_
     - Similarly to above, connect each of the servos' **GND** connections to the available ones on your receiver. This is usually the outer brown/black wire on servos.
 - ### Input
-  - **SDA** _f2f_ (IMU) : **GP8**
-  - **SCL** _f2f_ (IMU) : **GP9**
+  - **SDA** _f2f_ (IMU) : **GP16**
+  - **SCL** _f2f_ (IMU) : **GP17**
   - **INPUT_AIL_PIN** _f2f_ : **GP1**
     - These input pins are going from the signal pin for the respective channel (in this case aileron) to the respective GPIO pin on the Pico.
     - If you don't know which pin on your receiver is the signal pin, connect your servo as you normally would to the row of pins. Whichever pin on the receiver is contacting the signal wire (usually orange, yellow, beige, or blue) is your signal pin.
