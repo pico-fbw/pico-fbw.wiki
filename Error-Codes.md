@@ -32,9 +32,7 @@ The LED will only flash at this fast rate during calibration, it should eventual
 
 ![fbw250](https://github.com/MylesAndMore/pico-fbw/assets/43725835/9b95ecfb-0d47-4be4-9272-e2826023856f)
 
-This indicates that there has been an error and the system has forcibly exited normal mode.
-
-Be aware this error will only activate if normal mode is currently selected. Even if there is a problem, the error will never show in direct mode.
+This indicates that there has been an error and the system has forcibly entered direct mode.
 
 - Causes
   - This issue is usually caused by a timeout with the IMU after it has been successfully initialized and was confirmed working after bootup.
@@ -42,7 +40,7 @@ Be aware this error will only activate if normal mode is currently selected. Eve
 - Fixes
   - This usually occurs when some wires have gotten disconnected, so please check all the connections with the IMU and restart the system.
   - If the problem persists, ensure your wiring is secure and cannot loosen in flight.
-  - The system *should* protect from any crazy high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring). 
+  - The system *should* protect from any extremely high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring). 
 
 ### FBW-500
 
@@ -68,18 +66,18 @@ This code indicates an error has occurred while setting up the servos.
 - Causes
   - The system could not properly configure the servos connected to it.
 - Fixes
-  - Try different servos if possible. If not, [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) so we can further look into details.
+  - Try different servos if possible. If not, [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) so we can further look into the details.
 
 ### FBW-1000
 
 ![fbw1000](https://github.com/MylesAndMore/pico-fbw/assets/43725835/62077575-46ec-4c70-b4fd-d985877484d0)
 
-This code also indicates an error pertaining to the IMU, but of a slightly different nature than FBW-250.
+This code indicates an error pertaining to the IMU module.
 
 - Causes
-  - This error is produced if the system was never able to initialize and confirm the IMU. This can happen if the unit is not connected properly or if the system does not recognize the correct type.
+  - This error is produced if the system is never able to initialize and confirm the IMU module. This can happen if the unit is not connected properly or if the system does not recognize the correct type.
 - Fixes
-  - The system runs many checks to confirm the identity and working status of the IMU, as does the IMU itself. Any of these checks failing can cause this error. As such, there are many different possible failure points, so I will cover the most common ones here. As always, if this doesn't work for you, feel free to [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) and get some help.
+  - The system runs many checks to confirm the identity and working status of the IMU. Any of these checks failing can cause this error. As such, there are many different possible failure points, so I will cover the most common ones here. As always, if this doesn't work for you, feel free to [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) and get some help.
   - Check that the IMU's wiring is securely connected--this error is often caused by wires that may have loosened in flight.
   - Ensure that the IMU is of the right type (default is BNO055) and has good quality. The system validates the identity of the IMU so if it receives an unexpected or invalid response, this error will trigger. You can take a look at [my recommended units](https://github.com/MylesAndMore/pico-fbw/wiki/Materials) to purchase here that have been confirmed to work with the system.
   - If you are using a different IMU type than the default, you will have to re-configure the project for that type to clear this error.
@@ -89,13 +87,19 @@ This code also indicates an error pertaining to the IMU, but of a slightly diffe
 
 ![fbw2000](https://github.com/MylesAndMore/pico-fbw/assets/43725835/225038a4-36cb-471d-82d6-2aa6359a734d)
 
-This code indicates an error with the PID tuning process.
+This code indicates an error with either the GPS module or the PID tuning process.
 
 - Causes
-  - Tuning of PID constants has failed.
-  - Tuning of PID constants has not yet been completed.
+  - If this error happens on startup:
+    - The system was unable to initialize and confirm the GPS module.
+  - If not:
+    - Tuning of PID constants has failed.
+    - Tuning of PID constants has not yet been completed.
 - Fixes
-  - If tuning has failed, unfortunately not much can be done without modifications to the configuration file and possibly tuning the PID manually.
-    - PID autotuning is quite complicated and may not work well with every system, so if it has failed in your case it is probably for good reason. You can try to remedy this issue by changing parameters as you see fit in the autotuning section of the config file, or
-    - (recommended option) Tune the PID manually. Guides on how to tune PID can be found online.
-  - If you were not within the tuning mode when this error occurred, this means no tuning has currently been completed. Either complete tuning before attempting to engage any assisting modes, or specify manual tuning values in the configuration to clear this error.
+  - If the GPS module is experiencing issues:
+    - Ensure all wiring is securely connected to the correct pins and that your GPS module supports the NMEA-0183 standard of communication.
+  - If tuning has failed:
+    - Unfortunately not much can be done without modifications to the configuration file and possibly tuning the PID manually.
+      - PID autotuning is complicated and may not work well with every system, so if it has failed in your case it is probably for a good reason. You can try to remedy this issue by changing parameters as you see fit in the autotuning section of the config file, or
+      - (recommended option) Tune the PID manually. Guides on how to tune PID can be found online.
+    - If you were not within the tuning mode when this error occurred, this means no tuning has currently been completed. Either complete tuning before attempting to engage any assisting modes, or specify manual tuning values in the configuration to clear this error.
