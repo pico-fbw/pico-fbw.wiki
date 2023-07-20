@@ -80,7 +80,7 @@ This code indicates an error pertaining to the IMU module.
   - The system runs many checks to confirm the identity and working status of the IMU. Any of these checks failing can cause this error. As such, there are many different possible failure points, so I will cover the most common ones here. As always, if this doesn't work for you, feel free to [open an issue](https://github.com/MylesAndMore/pico-fbw/issues/new) and get some help.
   - Check that the IMU's wiring is securely connected--this error is often caused by wires that may have loosened in flight.
   - Ensure that the IMU is of the right type (default is BNO055) and has good quality. The system validates the identity of the IMU so if it receives an unexpected or invalid response, this error will trigger. You can take a look at [my recommended units](https://github.com/MylesAndMore/pico-fbw/wiki/Materials) to purchase here that have been confirmed to work with the system.
-  - If you are using a different IMU type than the default, you will have to re-configure the project for that type to clear this error.
+  - If you are using a different IMU type than the default, you will have to [re-configure the project](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring) for that type to clear this error.
   - Make sure that the IMU is fully calibrated as per the [calibration guide](https://github.com/MylesAndMore/pico-fbw/wiki/First-Boot-&-Calibration).
 
 ### FBW-2000
@@ -97,7 +97,10 @@ This code indicates an error with either the GPS module or the PID tuning proces
     - Tuning of PID constants has not yet been completed.
 - Fixes
   - If the GPS module is experiencing issues:
-    - Ensure all wiring is securely connected to the correct pins and that your GPS module supports the NMEA-0183 standard of communication.
+    - Ensure that your GPS module supports a baud rate of 9600 (the default set in the configuration), this can usually be found in your module's datasheet.
+      - If your module utilizes a baud rate other than 9600, you must modify the GPS_BAUDRATE value in the configuration file to communicate using the correct baud rate. Here is [how to do so](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring).
+    - Ensure your GPS module supports the NMEA-0183 standard of communication, this information can also be found in your module's datasheet.
+    - Check that all wiring is securely connected to the correct pins defined in your configuration file.
   - If tuning has failed:
     - Unfortunately not much can be done without modifications to the configuration file and possibly tuning the PID manually.
       - PID autotuning is complicated and may not work well with every system, so if it has failed in your case it is probably for a good reason. You can try to remedy this issue by changing parameters as you see fit in the autotuning section of the config file, or
