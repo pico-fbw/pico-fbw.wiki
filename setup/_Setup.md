@@ -1,5 +1,3 @@
-# Setup
-
 This section contains all of the information you need to know to get your pico-fbw install set up and running.
 
 - [Wiring](https://github.com/pico-fbw/pico-fbw/wiki/Wiring)

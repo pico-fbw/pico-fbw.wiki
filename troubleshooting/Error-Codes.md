@@ -1,5 +1,3 @@
-## Error Codes
-
 This page covers all of the possible error codes for the system to output, what they mean, and how to fix them.
 
 All error codes are produced by blinking the Pico's onboard LED at a set rate; this is also how the error codes are numbered.
@@ -40,7 +38,7 @@ This indicates that there has been an error and the system has forcibly entered 
 - Fixes
   - This usually occurs when some wires have gotten disconnected, so please check all the connections with the IMU and restart the system.
   - If the problem persists, ensure your wiring is secure and cannot loosen in flight.
-  - The system *should* protect from any extremely high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring). 
+  - The system *should* protect from any extremely high bank or pitch angles in flight and as such it will disable itself if the angles ever become that high. If you are consistently getting disabled out of normal mode and you have checked your IMU, this may be the cause. Consider tuning the PID gains of the aircraft to make it more stable in flight, and you may also increase these flight limits if you need to, but be careful in doing so. Take a look at how to configure that [here](https://github.com/MylesAndMore/pico-fbw/wiki/_Building-&-Configuring).
 
 ### FBW-500
 
@@ -59,7 +57,7 @@ This code indicates an error has occurred with the calibration process.
 
 ### FBW-800
 
-_GIF TBD_
+*GIF TBD*
 
 This code indicates an error has occurred while setting up the servos.
 

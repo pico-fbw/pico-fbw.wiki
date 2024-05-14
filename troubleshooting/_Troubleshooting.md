@@ -1,6 +1,6 @@
-It looks like you're having some issues with the system. We're sorry, but let's work it out together!
+It looks like you're having some issues with pico-fbw. We're sorry, but let's work it out together!
 
-The system can throw errors in a couple of ways. The first is FBW-xxxx error codes that can be diagnosed via the Pico's onboard LED. If that isn't enough to troubleshoot the issue, the system outputs a complete debug log over serial that can be used to easily pinpoint any problems!
+pico-fbw can throw errors in a couple of ways. The first is FBW-xxxx error codes that can be diagnosed via the Pico's onboard LED. If that isn't enough to troubleshoot the issue, pico-fbw outputs a complete debug log over serial that can be used to easily pinpoint any problems!
 
 We recommend starting with the LED-based error codes and moving onto the debug logs if you can't solve the problem there.
 

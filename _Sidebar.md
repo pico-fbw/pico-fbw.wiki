@@ -1,6 +1,6 @@
 ## Sections
 
-- [Setup](https://github.com/pico-fbw/pico-fbw/wiki/setup/_Setup)
+- [Setup](https://github.com/pico-fbw/pico-fbw/wiki/_Setup)
   - [Wiring](https://github.com/pico-fbw/pico-fbw/wiki/Wiring)
   - [First Boot & Calibration](https://github.com/pico-fbw/pico-fbw/wiki/First-Boot-&-Calibration)
   - [Quick Start](https://github.com/pico-fbw/pico-fbw/wiki/Quick-Start)
