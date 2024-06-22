@@ -26,7 +26,8 @@ so you can create programs that interact with pico-fbw over its API. As an examp
 
 ### How to use the API
 
-The API contains many commands, which can be broken up into four main sections: **GET**, **SET**, **TEST**, and **MISC**.
+The API utilizes JSON for input and output, so a base understanding of this data format is necessary.
+It contains many commands, which can be broken up into four main sections: **GET**, **SET**, **TEST**, and **MISC**.
 
 - **GET** commands obtain information from pico-fbw, such as sensor data, control inputs, config values, and more.
 - **SET** commands command pico-fbw to execute actions, such as changing modes, thrust, and moving the aircraft.
